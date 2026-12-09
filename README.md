@@ -29,3 +29,7 @@ What I enjoy most is a problem that can be broken down, tested, and fixed in a w
 
  [Solar Paper_Final.pdf](https://github.com/user-attachments/files/36075543/Solar.Paper_Final.pdf)
 
+ ## Contact Information
+
+For the best point of contact email [Milo's Email] with the subject line "GitHub Contact"-- Thank you!
+
