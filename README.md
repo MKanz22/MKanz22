@@ -16,7 +16,7 @@ What I enjoy most is a problem that can be broken down, tested, and fixed in a w
  - Data accuracy with structured records: nearly three years preparing bankruptcy filings from detailed financial records under strict deadlines.
  - Git and GitHub (developing): maintaining this portfolio
 
-## Career Goals
+## Career Goals 
 
  My current career goal is to find a job where I can conduct analysis using data to present conclusions. At this point in my career I have strong skills in writing and synthesis but weaker technical skills, 
  my goal is to improve these technical skills though in the field experience. With my background in political science a role in policy analytics would be a good fit. A more specific area would be working for 
