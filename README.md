@@ -16,20 +16,20 @@ What I enjoy most is a problem that can be broken down, tested, and fixed in a w
  - Data accuracy with structured records: nearly three years preparing bankruptcy filings from detailed financial records under strict deadlines.
  - Git and GitHub (developing): maintaining this portfolio
 
- ## Career Goals
+## Career Goals
 
  My current career goal is to find a job where I can conduct analysis using data to present conclusions. At this point in my career I have strong skills in writing and synthesis but weaker technical skills, 
  my goal is to improve these technical skills though in the field experience. With my background in political science a role in policy analytics would be a good fit. A more specific area would be working for 
  an electricity utility doing demand forecasting. This has a combination of data analysis and policy/political science. 
 
- ## Projects 
+## Projects 
 
  Below I've attached a recent project which is a Solar Project analysis for an Amazon Warehouse. For this project is a good demonstration of my abilities due to the variety of skills and tools that were used 
  including: Research, R Studio, Excel, Analysis and AI. 
 
  [Solar Paper_Final.pdf](https://github.com/user-attachments/files/36075543/Solar.Paper_Final.pdf)
 
- ## Contact Information
+## Contact Information
 
 For the best point of contact email [Milo's Email] with the subject line "GitHub Contact"-- Thank you!
 
